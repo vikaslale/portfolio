@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Vikas Lale | Angular & Node.js Developer",
   description:
-    "Portfolio of Vikas Lale — Angular & Node.js Developer with 5 years of experience building scalable web applications with Angular, NestJS, PostgreSQL, and Redis.",
+    "Portfolio of Vikas Lale — Angular & Node.js Developer based in Mumbai with 4.5+ years of experience building scalable web applications with Angular, Node.js, NestJS, PostgreSQL, and Redis.",
 };
 
 export default function RootLayout({

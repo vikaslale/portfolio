@@ -30,13 +30,16 @@ export const profile = {
   name: "Vikas Lale",
   title: "Angular & Node.js Developer",
   subtitle: "Software Developer",
-  yearsOfExperience: 5,
+  /** Feb 2022 - present. Shown as "4.5+ years". */
+  yearsOfExperience: "4.5+",
+  location: "Mumbai, India",
   email: "vikaslalevpl@gmail.com",
   phone: "7738768926",
+  phoneDisplay: "+91 77387 68926",
   linkedin: "https://www.linkedin.com/in/vikas-lale",
   linkedinLabel: "linkedin.com/in/vikas-lale",
   tagline:
-    "I build complete web applications — the screens users see (Angular) and the servers, APIs and databases behind them (Node.js, NestJS, PostgreSQL). 5 years of experience in finance, taxation, and FMCG projects.",
+    "I build complete web applications — the screens users see (Angular) and the servers, APIs and databases behind them (Node.js, NestJS, PostgreSQL). 4.5+ years of experience in finance, taxation, and FMCG projects, based in Mumbai.",
   currentCompany: "Atriina Technology Pvt. Ltd.",
   currentProject: "1Finance",
   currentRole: "Currently leading the Taxation frontend at 1Finance",
@@ -48,7 +51,8 @@ export const profile = {
 export const atAGlance = [
   { label: "Role", value: "Angular & Node.js Developer (Full-stack)" },
   { label: "Current position", value: "Frontend Lead – Taxation (1Finance)" },
-  { label: "Total experience", value: "5 years" },
+  { label: "Total experience", value: "4.5+ years (since Feb 2022)" },
+  { label: "Location", value: "Mumbai, India" },
   { label: "Current company", value: "Atriina Technology Pvt. Ltd." },
   { label: "Current project", value: "1Finance (FinTech & Taxation)" },
   { label: "Industries", value: "Finance, Taxation, FMCG, International (Dubai)" },
@@ -85,29 +89,28 @@ export const strengths = [
 ];
 
 export const summary: string[] = [
-  "Angular & Node.js Developer with 5 years of experience in designing, developing, and maintaining scalable web applications. Currently leading the Taxation frontend at 1Finance. Strong hands-on experience in Angular, TypeScript, JavaScript, Node.js, NestJS, REST APIs, PostgreSQL, Redis, and MongoDB.",
-  "Experienced in developing both frontend and backend applications, building RESTful APIs and microservices, integrating third-party services, implementing performance optimizations, and developing complex business workflows.",
-  "Worked on financial, taxation, FMCG, and Dubai-based client projects, including white-labeled applications, Huawei Cloud Server, Huawei Object Storage Service (OBS), payment gateway integration, API integrations, and enterprise web applications.",
-  "Strong understanding of application performance, reusable component development, API integration, database-driven applications, debugging, testing, and end-to-end feature delivery in Agile environments.",
+  "Angular & Node.js Developer with 4.5+ years of experience building scalable financial and enterprise web applications using Angular (v8 to v19), TypeScript, Node.js, NestJS, PostgreSQL, Redis and MongoDB. Currently leading the Taxation frontend at 1Finance.",
+  "Builds both frontend and backend: Angular dashboards and multi-step Reactive Forms, plus RESTful APIs and microservices that handle INR 12,000+ crore in advisory assets. Reduced load times by 70% using Redis caching and pagination.",
+  "Delivered payment gateway (PhonePe), WhatsApp/SMS/Email and cloud storage (Huawei OBS, AWS S3) integrations for finance, taxation, FMCG and Dubai-based client projects, working in Agile/Scrum teams from requirement to production.",
 ];
 
 export const highlights = [
-  { value: "5+", label: "Years experience" },
-  { value: "Lead", label: "Taxation frontend" },
-  { value: "4", label: "Company awards" },
-  { value: "8 → 21", label: "Angular upgrade delivered" },
+  { value: "4.5+", label: "Years experience" },
+  { value: "₹12K Cr+", label: "Advisory assets handled" },
+  { value: "70%", label: "Faster load times" },
+  { value: "8 → 19", label: "Angular versions upgraded" },
 ];
 
 export const skills: SkillGroup[] = [
   {
     category: "Frontend",
     description: "The part of a website users see and click",
-    items: ["Angular", "TypeScript", "JavaScript", "RxJS", "HTML5", "CSS3"],
+    items: ["Angular (v8 - v19)", "TypeScript", "JavaScript", "RxJS", "Angular Reactive Forms", "HTML5", "CSS3"],
   },
   {
     category: "Backend",
     description: "Servers and APIs that process data behind the scenes",
-    items: ["Node.js", "NestJS", "REST APIs", "Microservices"],
+    items: ["Node.js", "NestJS", "REST APIs", "Microservices", "Webhooks"],
   },
   {
     category: "Databases",
@@ -117,7 +120,12 @@ export const skills: SkillGroup[] = [
   {
     category: "Cloud & Storage",
     description: "Hosting applications and storing files online",
-    items: ["Huawei Cloud Server", "Huawei OBS", "AWS S3"],
+    items: ["AWS S3", "Huawei Cloud Server", "Huawei OBS"],
+  },
+  {
+    category: "Integrations",
+    description: "Connecting the app to payment and messaging services",
+    items: ["PhonePe Payment Gateway", "WhatsApp, SMS & Email APIs", "Third-party APIs"],
   },
   {
     category: "Tools",
@@ -128,10 +136,10 @@ export const skills: SkillGroup[] = [
     category: "Practices",
     description: "How I work and deliver quality software",
     items: [
-      "API Integration",
       "Performance Optimization",
-      "Reactive Forms",
-      "Client-Side & Server-Side Pagination",
+      "Caching",
+      "Server-Side & Client-Side Pagination",
+      "Code Reviews",
       "Agile / Scrum",
     ],
   },
@@ -139,22 +147,23 @@ export const skills: SkillGroup[] = [
 
 export const experience: Experience[] = [
   {
-    role: "Frontend Lead (Taxation) · Angular & Node.js Developer",
+    role: "Frontend Lead - Angular & Node.js Developer",
     company: "Atriina Technology Pvt. Ltd.",
     client: "1Finance",
     summary:
-      "Currently leading the Taxation frontend team, while also building backend services — for a FinTech company's tax-filing and financial planning applications.",
+      "Leading the Taxation frontend team and building backend services for a FinTech company's tax-filing and financial planning platform.",
     period: "Nov 2023 – Present",
+    location: "Mumbai, India",
     highlights: [
-      "**Currently leading the Taxation frontend** — owning the Angular architecture, task planning, code reviews, and guiding the team.",
-      "Developed and maintained **large-scale Angular applications** for financial and taxation use cases.",
-      "Built the **Tax Plan Dashboard** and **ITR Forms 1–4** workflows using **multi-step Angular Reactive Forms** with real-time tax calculation.",
-      "Developed scalable backend microservices using **Node.js, NestJS, and PostgreSQL** for customer financial data.",
-      "Integrated **PhonePe payment gateway** with webhook handling and payment reconciliation.",
-      "Integrated **WhatsApp, SMS, and Email APIs** for automated customer communication.",
-      "Improved API response time using **Redis caching and server-side pagination**.",
-      "Worked on application performance optimization, debugging, and code quality improvements.",
-      "Coordinated with product, backend, and QA teams to deliver end-to-end features and resolve production issues.",
+      "**Leading the Taxation frontend team**, owning the Angular architecture, sprint task planning, code reviews and mentoring developers.",
+      "Built scalable **microservices with Node.js, NestJS, TypeScript and PostgreSQL** to manage customer financial data, securely handling **INR 12,000+ crore in advisory assets**.",
+      "Integrated the **PhonePe payment gateway** with REST APIs, webhook handling and reconciliation logic, enabling seamless online payments for **thousands of users**.",
+      "Developed the **Tax Plan Dashboard** and upgraded the application from **Angular 15 to Angular 19**, showing real-time financial summaries, tax liabilities, deductions and filing history.",
+      "Designed and built the **Taxation module (ITR Forms 1 to 4 filing)** using multi-step **Angular Reactive Forms** and validation workflows to simplify tax compliance.",
+      "Built a **live tax calculation engine** giving users instant feedback on income, deductions and tax-saving investments.",
+      "Automated onboarding and follow-up communication by integrating **WhatsApp, SMS and Email APIs**, improving user engagement and reducing manual effort.",
+      "Reduced load times by **70%** on high-traffic endpoints using **Redis caching and server-side pagination**.",
+      "Collaborated with product, backend and QA teams in **Agile/Scrum** sprints to deliver features end-to-end and resolve production issues.",
     ],
   },
   {
@@ -164,15 +173,13 @@ export const experience: Experience[] = [
     summary:
       "Built a complete white-labelled business application for a Dubai client, end-to-end (frontend + backend), hosted on Huawei Cloud.",
     period: "Sep 2025 – Present",
-    location: "Dubai-Based Project",
+    location: "Dubai-based client (remote)",
     highlights: [
-      "Developed the application **end-to-end (frontend + backend)** using Angular, Node.js, TypeScript, and REST APIs.",
-      "Built a **white-labeled application** customized for client-specific branding, UI, and configurations.",
-      "Developed **reusable Angular components**, forms, validations, and backend business logic in Node.js.",
-      "Integrated **Huawei Object Storage Service (OBS)** for file upload and retrieval; deployed on **Huawei Cloud Server**.",
-      "Implemented frontend-backend integration using **RESTful APIs**, including validations and error handling.",
-      "Implemented client-specific customizations while keeping the application reusable and scalable.",
-      "Handled requirement analysis, integration, testing, debugging, and deployment support.",
+      "Built a **white-labelled business application end-to-end** (frontend + backend) using **Angular, Node.js, TypeScript and REST APIs**.",
+      "Delivered client-specific branding, UI and configuration while keeping the codebase **reusable and scalable**.",
+      "Developed **reusable Angular components**, forms and validations, and the backend business logic in Node.js.",
+      "Integrated **Huawei Object Storage Service (OBS)** for file upload and retrieval and deployed on **Huawei Cloud Server**.",
+      "Owned requirement analysis, API integration, error handling, testing, debugging and deployment support.",
     ],
   },
   {
@@ -180,16 +187,16 @@ export const experience: Experience[] = [
     company: "Atriina Technology Pvt. Ltd.",
     client: "Minet",
     summary:
-      "Maintained and improved an FMCG web application, including a major upgrade from Angular 8 to Angular 21 and performance improvements.",
+      "Built and maintained an FMCG web panel, including a major upgrade from Angular 8 to Angular 15 and a 70% speed improvement.",
     period: "Feb 2022 – Nov 2023",
+    location: "Mumbai, India",
     highlights: [
-      "Developed and maintained an **FMCG web application** using Angular.",
-      "Upgraded the application from **Angular 8 to Angular 21**.",
-      "Implemented **server-side and client-side pagination** to improve performance and user experience.",
-      "Implemented **frontend performance enhancements** to improve application response time.",
-      "Optimized project structure, dependencies, and reusable components for better maintainability.",
-      "Integrated RESTful APIs and collaborated with backend developers for end-to-end feature development.",
-      "Participated in debugging, testing, deployment support, and production issue resolution.",
+      "Built and maintained an **FMCG web panel** using **Angular and TypeScript**.",
+      "Upgraded the application from **Angular 8 to Angular 15**, adopting the latest framework features and improvements.",
+      "Implemented **server-side and client-side pagination** and performance optimizations, achieving a **70% speed improvement**.",
+      "Optimized project structure and dependencies to improve code maintainability and reusability.",
+      "Integrated **RESTful APIs** with backend developers, improving the scalability of the client's digital platform.",
+      "Supported debugging, testing, deployment and production issue resolution.",
     ],
   },
 ];
@@ -200,11 +207,12 @@ export const projects: Project[] = [
     subtitle: "Taxation & Financial Applications",
     technologies: ["Angular", "Node.js", "NestJS", "TypeScript", "PostgreSQL", "Redis"],
     highlights: [
-      "Developed financial and taxation applications using Angular and Node.js.",
+      "Developed financial and taxation applications using Angular (upgraded 15 → 19) and Node.js.",
+      "Backend microservices securely handle INR 12,000+ crore in advisory assets.",
       "Worked on tax planning, taxation, ITR filing, financial dashboards, and customer financial data workflows.",
       "Implemented Angular Reactive Forms, validations, reusable components, and complex business workflows.",
       "Developed backend APIs and microservices using Node.js and NestJS.",
-      "Implemented performance optimization using caching, pagination, and frontend optimization techniques.",
+      "Reduced load times by 70% using Redis caching, pagination and frontend optimization.",
       "Worked on third-party API integrations and automated communication workflows.",
     ],
   },
@@ -226,7 +234,7 @@ export const projects: Project[] = [
     technologies: ["Angular", "TypeScript", "JavaScript", "REST APIs"],
     highlights: [
       "Developed and maintained an FMCG web application using Angular.",
-      "Upgraded the application from Angular 8 to Angular 21 with modern framework features.",
+      "Upgraded the application from Angular 8 to Angular 15 and achieved a 70% speed improvement.",
       "Implemented server-side and client-side pagination to improve performance and user experience.",
       "Implemented frontend performance enhancements to improve application response time.",
       "Optimized project structure, dependencies, and reusable components for better maintainability.",

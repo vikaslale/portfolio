@@ -176,7 +176,7 @@ export default function Home() {
               Hi, I&apos;m <span className={gradientText}>{profile.name}</span>
             </h1>
             <p className="mt-4 text-xl font-medium text-slate-700 sm:text-2xl">
-              {profile.title} <span className="text-slate-500">·</span> {profile.yearsOfExperience}+ years
+              {profile.title} <span className="text-slate-500">·</span> {profile.yearsOfExperience} years
             </p>
             <p className="mt-3 inline-flex items-center gap-2 rounded-xl border border-indigo-400/30 bg-indigo-500/10 px-3 py-1.5 text-sm font-medium text-indigo-700">
               <span aria-hidden>★</span> {profile.currentRole}
