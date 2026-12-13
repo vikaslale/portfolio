@@ -95,7 +95,7 @@ export const highlights = [
   { value: "5+", label: "Years experience" },
   { value: "Lead", label: "Taxation frontend" },
   { value: "4", label: "Company awards" },
-  { value: "8 → 15", label: "Angular upgrade delivered" },
+  { value: "8 → 21", label: "Angular upgrade delivered" },
 ];
 
 export const skills: SkillGroup[] = [
@@ -180,11 +180,11 @@ export const experience: Experience[] = [
     company: "Atriina Technology Pvt. Ltd.",
     client: "Minet",
     summary:
-      "Maintained and improved an FMCG web application, including a major upgrade from Angular 8 to Angular 15 and performance improvements.",
+      "Maintained and improved an FMCG web application, including a major upgrade from Angular 8 to Angular 21 and performance improvements.",
     period: "Feb 2022 – Nov 2023",
     highlights: [
       "Developed and maintained an **FMCG web application** using Angular.",
-      "Upgraded the application from **Angular 8 to Angular 15**.",
+      "Upgraded the application from **Angular 8 to Angular 21**.",
       "Implemented **server-side and client-side pagination** to improve performance and user experience.",
       "Implemented **frontend performance enhancements** to improve application response time.",
       "Optimized project structure, dependencies, and reusable components for better maintainability.",
@@ -226,7 +226,7 @@ export const projects: Project[] = [
     technologies: ["Angular", "TypeScript", "JavaScript", "REST APIs"],
     highlights: [
       "Developed and maintained an FMCG web application using Angular.",
-      "Upgraded the application from Angular 8 to Angular 15 with modern framework features.",
+      "Upgraded the application from Angular 8 to Angular 21 with modern framework features.",
       "Implemented server-side and client-side pagination to improve performance and user experience.",
       "Implemented frontend performance enhancements to improve application response time.",
       "Optimized project structure, dependencies, and reusable components for better maintainability.",
