@@ -90,14 +90,14 @@ export const strengths = [
 
 export const summary: string[] = [
   "Angular & Node.js Developer with 4.5+ years of experience building scalable financial and enterprise web applications using Angular (v8 to v19), TypeScript, Node.js, NestJS, PostgreSQL, Redis and MongoDB. Currently leading the Taxation frontend at 1Finance.",
-  "Builds both frontend and backend: Angular dashboards and multi-step Reactive Forms, plus RESTful APIs and microservices that handle INR 12,000+ crore in advisory assets. Reduced load times by 70% using Redis caching and pagination.",
+  "Builds both frontend and backend: Angular dashboards and multi-step Reactive Forms, plus RESTful APIs and microservices that handle INR 12,000+ crore in advisory assets. Reduced load times by 76% using Redis caching and pagination.",
   "Delivered payment gateway (PhonePe), WhatsApp/SMS/Email and cloud storage (Huawei OBS, AWS S3) integrations for finance, taxation, FMCG and Dubai-based client projects, working in Agile/Scrum teams from requirement to production.",
 ];
 
 export const highlights = [
   { value: "4.5+", label: "Years experience" },
   { value: "₹12K Cr+", label: "Advisory assets handled" },
-  { value: "70%", label: "Faster load times" },
+  { value: "76%", label: "Faster load times" },
   { value: "8 → 19", label: "Angular versions upgraded" },
 ];
 
@@ -162,7 +162,7 @@ export const experience: Experience[] = [
       "Designed and built the **Taxation module (ITR Forms 1 to 4 filing)** using multi-step **Angular Reactive Forms** and validation workflows to simplify tax compliance.",
       "Built a **live tax calculation engine** giving users instant feedback on income, deductions and tax-saving investments.",
       "Automated onboarding and follow-up communication by integrating **WhatsApp, SMS and Email APIs**, improving user engagement and reducing manual effort.",
-      "Reduced load times by **70%** on high-traffic endpoints using **Redis caching and server-side pagination**.",
+      "Reduced load times by **76%** on high-traffic endpoints using **Redis caching and server-side pagination**.",
       "Collaborated with product, backend and QA teams in **Agile/Scrum** sprints to deliver features end-to-end and resolve production issues.",
     ],
   },
@@ -212,7 +212,7 @@ export const projects: Project[] = [
       "Worked on tax planning, taxation, ITR filing, financial dashboards, and customer financial data workflows.",
       "Implemented Angular Reactive Forms, validations, reusable components, and complex business workflows.",
       "Developed backend APIs and microservices using Node.js and NestJS.",
-      "Reduced load times by 70% using Redis caching, pagination and frontend optimization.",
+      "Reduced load times by 76% using Redis caching, pagination and frontend optimization.",
       "Worked on third-party API integrations and automated communication workflows.",
     ],
   },
